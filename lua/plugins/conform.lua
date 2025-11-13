@@ -7,10 +7,10 @@ return {
     formatters_by_ft = {
       lua = { "stylua" },
       python = { "isort", "black" },
-      javascript = { "prettierd", "prettier", stop_after_first = true },
-      typescript = { "prettier" },
-      javascriptreact = { "prettier" },
-      typescriptreact = { "prettier" },
+      javascript = { 'eslint_d', "prettier" },
+      typescript = { 'eslint_d', "prettier" },
+      javascriptreact = { 'eslint_d', "prettier" },
+      typescriptreact = { 'eslint_d', "prettier" },
       html = { "prettier" },
       json = { "prettier" },
       markdown = { "prettier" },
@@ -21,7 +21,7 @@ return {
       lsp_format = "fallback",
     },
     -- Set up format-on-save
-    format_on_save = { timeout_ms = 500, lsp_fallback = true },
+    format_on_save = { timeout_ms = 500, lsp_format = "fallback" },
     -- Customize formatters
     formatters = {
       shfmt = {
